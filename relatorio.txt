@@ -1,0 +1,293 @@
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_condicao1.py
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_condicao1.py
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_condicao2.py
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_condicao2.py
+Nível de conhecimento júnior.
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_condicao2.py
+Nível de conhecimento pleno.
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_repeticao1.py
+Digite um número qualquer ou 0 para sair:24
+Digite um número qualquer ou 0 para sair:55
+Número digitado:  55
+Digite um número qualquer ou 0 para sair:0
+Número digitado:  0
+Digite um número qualquer ou 0 para sair:0
+Número digitado:  0
+Digite um número qualquer ou 0 para sair:15
+Número digitado:  15
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_repeticao1.py
+Digite um número qualquer ou 0 para sair:65
+Número digitado:  65
+Digite um número qualquer ou 0 para sair:bolinha verde
+Número digitado:  bolinha verde
+Digite um número qualquer ou 0 para sair:onde e o banheiro
+Número digitado:  onde e o banheiro
+Digite um número qualquer ou 0 para sair:0
+Número digitado:  0
+Digite um número qualquer ou 0 para sair:0
+Número digitado:  0
+Digite um número qualquer ou 0 para sair:0
+Número digitado:  0
+ recent call last):
+  File "c:\Users\Cliente\Trabalho1\estruturas_repeticao1.py", line 3, in <module>
+    entrada_idade = input('Digite um número qualquer ou 
+0 para sair:')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^KeyboardInterrupt
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_repeticao1.py
+Digite um número qualquer ou 0 para sair:453543
+Número digitado:  453543
+Digite um número qualquer ou 0 para sair:0
+Número digitado:  0
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_repeticao2.py
+Caractere:  O
+Caractere:  l
+Caractere:  á
+Caractere:  ,
+Caractere:
+Caractere:  a
+Caractere:  ç
+Caractere:  o
+Caractere:
+Caractere:  f
+Caractere:  o
+Caractere:  r
+Caractere:  .
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_repeticao2.py
+Caractere:  O
+Caractere:  l
+Caractere:  á
+Caractere:  ,
+Caractere:
+Caractere:  l
+Caractere:  a
+Caractere:  ç
+Caractere:  o
+Caractere:
+Caractere:  f
+Caractere:  o
+Caractere:  r
+Caractere:  .
+Número do intervalo:  1
+Número do intervalo:  3
+Número do intervalo:  4
+Número do intervalo:  5
+Número do intervalo:  6
+Número do intervalo:  7
+Número do intervalo:  8
+Número do intervalo:  9
+Número do intervalo:  10
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_repeticao2.py
+Caractere: O
+Caractere: l
+Caractere: á
+Caractere: ,
+Caractere:
+Caractere: l
+Caractere: a
+Caractere: ç
+Caractere: o
+Caractere:
+Caractere: f
+Caractere: r
+Caractere: .
+Traceback (most recent call last):
+  File "c:\Users\Cliente\Trabalho1\estruturas_repeticao2.py", line 5, in <module>
+    print('Número do intervalo: '+ item)
+          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "int") to str  
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_repeticao2.py
+Caractere: O
+Caractere: l
+Caractere: á
+Caractere: ,
+Caractere:
+Caractere: l
+Caractere: a
+Caractere: ç
+Caractere: o
+Caractere:
+Caractere: f
+Caractere: o
+Caractere: r
+Caractere: .
+Número do intervalo: 1
+Número do intervalo: 3
+Número do intervalo: 4
+Número do intervalo: 5
+Número do intervalo: 6
+Número do intervalo: 7
+Número do intervalo: 8
+Número do intervalo: 9
+Número do intervalo: 10
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_repeticao2.py
+Caractere: O
+Caractere: l
+Caractere: á
+Caractere: ,
+Caractere:
+Caractere: l
+Caractere: a
+Caractere: ç
+Caractere: o
+Caractere:
+Caractere: f
+Caractere: o
+Caractere: r
+Caractere: .
+Número do intervalo:  1
+Número do intervalo:  3
+Número do intervalo:  4
+Número do intervalo:  5
+Número do intervalo:  6
+Número do intervalo:  7
+Número do intervalo:  8
+Número do intervalo:  9
+Número do intervalo:  10
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/estruturas_repeticao2.py
+Caractere:  O
+Caractere:  l
+Caractere:  á
+Caractere:  ,
+Caractere:
+Caractere:  l
+Caractere:  a
+Caractere:  ç
+Caractere:  o
+Caractere:
+Caractere:  f
+Caractere:  o
+Caractere:  r
+Caractere:  .
+Número do intervalo: 1
+Número do intervalo: 3
+Número do intervalo: 4
+Número do intervalo: 5
+Número do intervalo: 6
+Número do intervalo: 7
+Número do intervalo: 8
+Número do intervalo: 9
+Número do intervalo: 10
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/funcoes1;py
+C:\Users\Cliente\AppData\Local\Programs\Python\Python312\python.exe: can't open file 'c:\\Users\\Cliente\\Trabalho1\\funcoes1': [Errno 2] No such file or directory     
+Python 3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+hon312/python.exe c:/Users/Cliente/Trabalho1/funcoes1.py
+
+  File "<stdin>", line 1
+hon312/python.exe c:/Users/Cliente/Trabalho1/funcoes1.py    ^
+SyntaxError: invalid syntax
+>>> exit()
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/funcoes1.py
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/funcoes2.py
+Bem-vindo, Administrador
+Bem-vindo, Administrador
+bem-vindo, Usuario
+bem-vindo, Usuario
+bem-vindo, Usuario
+a/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/funcoes2.py
+Traceback (most recent call last):
+  File "c:\Users\Cliente\Trabalho1\funcoes2.py", line 7, in <module>
+    loginUsuario('Admin')
+TypeError: loginUsuario() missing 1 required positional 
+argument: 'bla'
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/ClBem-vindo, Administrador
+5
+Traceback (most recent call last):
+  File "c:\Users\Cliente\Trabalho1\funcoes2.py", line 8, in <module>
+    loginUsuario('admin')
+TypeError: loginUsuario() missing 1 required positional 
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/funcoes2.py
+Bem-vindo, Administrador
+Bem-vindo, Administrador
+bem-vindo, Usuario
+bem-vindo, Usuario
+bem-vindo, Usuario
+a/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/funcoes2.py
+Traceback (most recent call last):
+  File "c:\Users\Cliente\Trabalho1\funcoes2.py", line 6, in <module>
+    loginUsuario('Admin')
+TypeError: loginUsuario() missing 1 required positional 
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/funcoes2.py
+Bem-vindo, Administrador
+Bem-vindo, Administrador
+bem-vindo, Usuario
+bem-vindo, Usuario
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/calculadora_v2.py
+Digite o primeiro número: 0
+Digite o segundo número: 23
+Digite a operaçâo: +
+Resultado da operaçâo: 023
+Deseja continuar? n
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/calculadora_v2.py
+Digite o primeiro número: 34
+Digite o segundo número: 53
+Digite a operaçâo: -
+Traceback (most recent call last):
+  File "c:\Users\Cliente\Trabalho1\calculadora_v2.py", line 33, in <module>
+    resultado = calculadora(primeiro, segundo, operacao)a/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/calculadora_v2.py
+Digite o primeiro número: 90
+Digite o segundo número: 34
+Digite a operaçâo: +
+Resultado da operaçâo: 9034
+Deseja continuar? N para sair, qualquer outro texto para continuar N
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/calculadora_v2.py
+Digite o primeiro número: 5
+Digite o segundo número: 3
+Digite a operaçâo: +
+Resultado da operaçâo: 8
+Deseja continuar? N para sair, qualquer outro texto para continuar f
+Digite o primeiro número: 5
+Digite o segundo número: 3
+Digite a operaçâo: -
+Resultado da operaçâo: 2
+Deseja continuar? N para sair, qualquer outro texto para continuar f
+Digite o primeiro número: 5
+Digite o segundo número: 3
+Digite a operaçâo: ;/
+Traceback (most recent call last):
+  File "c:\Users\Cliente\Trabalho1\calculadora_v2.py", line 33, in <module>
+    resultado = calculadora(int(primeiro), int(segundo),                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Cliente\Trabalho1\calculadora_v2.py", line 27, in calculadora
+    return resultado
+           ^^^^^^^^^
+UnboundLocalError: cannot access local variable 'resultado' where it is not associated with a value
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/calculadora_v2.py
+Digite o primeiro número: 5
+Digite o segundo número: 3
+Digite a operaçâo: /
+Resultado da operaçâo: 1.6666666666666667
+Deseja continuar? N para sair, qualquer outro texto para continuar g
+Digite o primeiro número: 5
+Digite o segundo número: 0
+Digite a operaçâo: /
+Não foi possível realizar a divisão por 0
+Resultado da operaçâo: None
+Deseja continuar? N para sair, qualquer outro texto para continuar & C:/Users/Cliente/AppData/Local/Programs/Pytuladora_v2.py
+Digite o primeiro número: 5
+Digite o segundo número: 0
+Digite a operaçâo: /
+Não foi possível realizar a divisão por 0
+Resultado da operaçâo: None
+Deseja continuar? N para sair, qualquer outro texto para continuar n
+PS C:\Users\Cliente\Trabalho1> & C:/Users/Cliente/AppData/Local/Programs/Python/Python312/python.exe c:/Users/Cliente/Trabalho1/calculadora_v2.py
+Digite o primeiro número: 5
+Digite o segundo número: 0
+Digite a operaçâo: /
+Resultado da operaçâo: Não foi possível realizar a divisão por 0
+Deseja continuar? N para sair, qualquer outro texto para continuar f
+Digite o primeiro número: 5
+Digite o segundo número: 3
+Digite a operaçâo: bolinha
+Resultado da operaçâo: Operacao invalida: bolinha
+Deseja continuar? N para sair, qualquer outro texto para continuar f
+Digite o primeiro número: 5
+Digite o segundo número: 3
+Digite a operaçâo: *
+Resultado da operaçâo: 15
+Deseja continuar? N para sair, qualquer outro texto para continuar f
+Digite o primeiro número: 5
+Digite o segundo número: 3
+Digite a operaçâo: onde e o banheiro
+Resultado da operaçâo: Operacao invalida: onde e o banheiro
+Deseja continuar? N para sair, qualquer outro texto para continuar n
+PS C:\Users\Cliente\Trabalho1>
